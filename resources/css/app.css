@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    font-family: Roboto;
+}
+
+select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.popup-content {
+    /* Đặt chiều cao tối đa của popup */
+    overflow: hidden;
+    transition: 0.3s ease-out;
+}

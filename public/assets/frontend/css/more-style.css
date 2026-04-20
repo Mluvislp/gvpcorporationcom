@@ -1,0 +1,244 @@
+@media (min-width: 1024px) {
+  .lg\:h-\[53px\] {
+    height: 53px;
+  }
+}
+@media not all and (min-width: 1024px) {
+  .max-lg\:top-\[80px\] {
+    top: 80px;
+  }
+  .max-lg\:top-\[70px\] {
+    top: 70px;
+  }
+  .max-lg\:mt-80 {
+    margin-top: 80px !important;
+  }
+  .-mt-lg\[320px\] {
+    margin-top: -320px !important;
+  }
+  .-max-lg\:lt-spacing-\[02px\] {
+    letter-spacing: -0.2px;
+  }
+}
+@keyframes titleChange {
+  0%,
+  12.66%,
+  100% {
+    transform: translate3d(0, 0%, 0);
+  }
+
+  16.66%,
+  29.32% {
+    transform: translate3d(0, -33.33%, 0);
+  }
+
+  33.32%,
+  45.98% {
+    transform: translate3d(0, -66.66%, 0);
+  }
+
+  49.98%,
+  62.64% {
+    transform: translate3d(0, -33.33%, 0);
+  }
+
+  66.64%,
+  79.3%,
+  95.96% {
+    transform: translate3d(0, 0%, 0);
+  }
+}
+.group:hover .group-hover\:rotate-\[180deg\] {
+  transform: rotate(180deg) !important;
+}
+.group:hover .group-hover\:d-block {
+  display: block !important;
+}
+.group:hover .group-hover\:d-none {
+  display: none !important;
+}
+.swiper-button-next, .swiper-button-prev {
+  z-index:3;
+}
+.hover-img > img {
+  transition: 0.6s;
+}
+.hover-img:hover img {
+  transform: scale(1.2);
+}
+.select2-hidden-accessible {
+  width: 100%;
+}
+.text-red {
+  color:red;
+}
+input, textarea {
+  outline:none !important;
+}
+input.has-error,
+textarea.has-error {
+  border: 1px solid red;
+}
+.select2-container--default .select2-selection--single.has-error {
+  border: 1px solid red;
+}
+.grecaptcha-badge {
+  display: none;
+}
+.select2-container--default .custome-country-select {
+  border: none;
+  border-radius: 0;
+}
+.select2-container .custome-country-select .select2-selection__rendered {
+  padding-left: 0;
+  border-bottom: 1px solid #7E90AA;
+  padding-bottom: 8px;
+  font-size: 20px;
+  line-height: 30px
+}
+@media not all and (min-width: 640px) {
+  .select2-container .custome-country-select .select2-selection__rendered {
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 400;
+  }
+  .max-sm\:pt-\[20px\] {
+    padding-top: 20px;
+  }
+  .max-sm\:pt-\[40px\] {
+    padding-top: 40px;
+  }
+  .custome-country-select .select2-selection__arrow b {
+    height: 7px !important;
+    width: 0.75rem !important;
+  }
+}
+.select2-container .custome-country-select .select2-selection__arrow {
+  top: 50%;
+  transform: translateY(-50%);
+}
+.custome-country-select .select2-selection__arrow b {
+  border: none !important;
+  width: 24px !important;
+  height: 24px !important;
+  left: unset !important;
+  transform: translateY(-50%) rotate(180deg);
+  background: url(./../images/search-result/arrow-down-select.svg) center no-repeat;
+}
+.select2-container--default.select2-container--open .custome-country-select .select2-selection__arrow b {
+  transform: translateY(-50%) rotate(0deg);
+}
+.select2-container--default .custome-country-select .select2-selection__placeholder {
+  color: #B5C3D8;
+}
+.custome-communication-dropdown,
+.custome-gender-dropdown,
+.custome-category-dropdown {
+  top: 11px;
+}
+@media (max-width:1200px) {
+  .table-of-content .info__left .selected-option-dropdown {
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+  .content-format ul {
+    margin-bottom:0;
+  }
+  .max-lg\:pb-\[30px\] {
+    padding-bottom: 30px;
+  }
+  .max-lg\:mb-\[20px\] {
+    margin-bottom: 20px;
+  }
+}
+.-mt-\[400px\] {
+  margin-top: -400px;
+}
+.mt-\[70px\] {
+  margin-top: 70px;
+}
+.select2-search__field {
+  width: 100%;
+  border: none !important;
+  padding: 5px 10px !important;
+  outline: none !important;
+}
+.hover\:text-\[\#0A5AC8\]:hover {
+  color: #0a5ac8;
+}
+.hover\:bg-\[\#0A5AC8\]:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(10 90 200 / var(--tw-bg-opacity));
+}
+.hover\:border-none:hover {
+  border: none;
+}
+.max-h-\[500px\] {
+  max-height: 500px;
+}
+.w-\[80px\] {
+  width: 80px;
+}
+.top-120 {
+  top: 30rem;
+}
+.group:hover .group-hover\:filter-white {
+  filter: brightness(0) invert(1);
+}
+.intl-tel-input .selected-flag .iti-flag {
+  margin-top:15px;
+}
+.intl-tel-input.separate-dial-code .selected-flag,
+.intl-tel-input .country-list .country.highlight, .intl-tel-input.allow-dropdown .flag-container:hover .selected-flag {
+  background: transparent;
+}
+.intl-tel-input .selected-flag .iti-arrow {
+  width: 12px;
+  height: 7px;
+  right:-54px;
+  background: url(./../images/search-result/arrow-down-select.svg) center no-repeat;
+  background-size: cover;
+  border: none;
+  transform: rotate(180deg);
+}
+.intl-tel-input.separate-dial-code .selected-dial-code {
+  font-size: 14px;
+  line-height: 20px;
+  color: #2D405B;
+}
+.intl-tel-input .selected-flag:after {
+  position: absolute;
+  height: 20px;
+  width: 1px;
+  background-color: #d0d0d0;
+  top: 0;
+  right: -60px;
+  bottom: 0;
+  margin: auto 0;
+  content: "";
+}
+
+.intl-tel-input input[type=tel] {
+  padding-left: 115px !important;
+}
+
+.custome-phone-country .country-code {
+  display: block;
+  padding-left: 29px;
+  padding-top: 10px;
+  font-size: 14px;
+  line-height: 20px;
+  color: #2D405B;
+}
+
+@media (min-width: 1280px) {
+  .xl\:w-\[370px\] {
+    width: 370px;
+  }
+}
+
+@media not all and (min-width: 768px) {
+  .max-md\:mb-\[60px\] {
+    margin-bottom: 60px;
+  }
+}

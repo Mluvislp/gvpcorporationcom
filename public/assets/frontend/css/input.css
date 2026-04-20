@@ -1,0 +1,108 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+@layer utilities {
+
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+  }
+}
+
+.animate-title-change {
+  animation-name: titleChange;
+  animation-duration: 10s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes titleChange {
+
+  0%,
+  12.66%,
+  100% {
+    transform: translate3d(0, -2.5%, 0);
+  }
+
+  16.66%,
+  29.32% {
+    transform: translate3d(0, -36.3%, 0);
+  }
+
+  33.32%,
+  45.98% {
+    transform: translate3d(0, -69.5%, 0);
+  }
+
+  49.98%,
+  62.64% {
+    transform: translate3d(0, -36.5%, 0);
+  }
+
+  66.64%,
+  79.3%,
+  95.96% {
+    transform: translate3d(0, -2.5%, 0);
+  }
+}
+
+.activeTab svg.icon-gradient-1 path:nth-child(1) {
+  fill: url(#paint0_linear_644_7767);
+}
+
+.activeTab svg.icon-gradient-1 path:nth-child(2) {
+  fill: url(#paint1_linear_644_7767);
+}
+
+.activeTab svg.icon-gradient-2 path:nth-child(1) {
+  fill: url(#paint0_linear_700_1698);
+}
+
+.activeTab svg.icon-gradient-2 path:nth-child(2) {
+  fill: url(#paint1_linear_700_1698);
+}
+
+.activeTab svg.icon-gradient-2 path:nth-child(3) {
+  fill: url(#paint2_linear_700_1698);
+}
+
+.mySwiperMeetOur .swiper-slide-thumb-active {
+  box-shadow: 0px 10px 10px -5px rgba(10, 90, 200, 0.3);
+}
+
+.mySwiperMeetOur .swiper-slide .overlay {
+  opacity: 0;
+  transition: .4s;
+
+}
+
+.mySwiperMeetOur .swiper-slide-thumb-active .overlay {
+  transition: .4s;
+  opacity: 1;
+  animation: animateHoverThumb ease .4s;
+}
+
+@keyframes animateHoverThumb {
+  0% {
+    transform: translate(190px, -65px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translate(0px, 0px);
+    opacity: 1;
+  }
+}

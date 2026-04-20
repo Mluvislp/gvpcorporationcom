@@ -1,0 +1,209 @@
+<?php
+
+use Monolog\Handler\NullHandler;
+use Monolog\Handler\StreamHandler;
+use Monolog\Handler\SyslogUdpHandler;
+
+return [
+
+    /*
+    |--------------------------------------------------------------------------
+    | Default Log Channel
+    |--------------------------------------------------------------------------
+    |
+    | This option defines the default log channel that gets used when writing
+    | messages to the logs. The name specified in this option should match
+    | one of the channels defined in the "channels" configuration array.
+    |
+    */
+
+    'default' => env('LOG_CHANNEL', 'stack'),
+
+    /*
+    |--------------------------------------------------------------------------
+    | Deprecations Log Channel
+    |--------------------------------------------------------------------------
+    |
+    | This option controls the log channel that should be used to log warnings
+    | regarding deprecated PHP and library features. This allows you to get
+    | your application ready for upcoming major versions of dependencies.
+    |
+    */
+
+    'deprecations' => env('LOG_DEPRECATIONS_CHANNEL', 'null'),
+
+    /*
+    |--------------------------------------------------------------------------
+    | Log Channels
+    |--------------------------------------------------------------------------
+    |
+    | Here you may configure the log channels for your application. Out of
+    | the box, Laravel uses the Monolog PHP logging library. This gives
+    | you a variety of powerful log handlers / formatters to utilize.
+    |
+    | Available Drivers: "single", "daily", "slack", "syslog",
+    |                    "errorlog", "monolog",
+    |                    "custom", "stack"
+    |
+    */
+
+    'channels' => [
+        'stack' => [
+            'driver' => 'stack',
+            'channels' => ['single'],
+            'ignore_exceptions' => false,
+        ],
+
+        'single' => [
+            'driver' => 'single',
+            'path' => storage_path('logs/laravel.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+        ],
+
+        'daily' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/laravel.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 14,
+        ],
+
+        'slack' => [
+            'driver' => 'slack',
+            'url' => env('LOG_SLACK_WEBHOOK_URL'),
+            'username' => 'Laravel Log',
+            'emoji' => ':boom:',
+            'level' => env('LOG_LEVEL', 'critical'),
+        ],
+
+        'papertrail' => [
+            'driver' => 'monolog',
+            'level' => env('LOG_LEVEL', 'debug'),
+            'handler' => SyslogUdpHandler::class,
+            'handler_with' => [
+                'host' => env('PAPERTRAIL_URL'),
+                'port' => env('PAPERTRAIL_PORT'),
+            ],
+        ],
+
+        'stderr' => [
+            'driver' => 'monolog',
+            'level' => env('LOG_LEVEL', 'debug'),
+            'handler' => StreamHandler::class,
+            'formatter' => env('LOG_STDERR_FORMATTER'),
+            'with' => [
+                'stream' => 'php://stderr',
+            ],
+        ],
+
+        'syslog' => [
+            'driver' => 'syslog',
+            'level' => env('LOG_LEVEL', 'debug'),
+        ],
+
+        'errorlog' => [
+            'driver' => 'errorlog',
+            'level' => env('LOG_LEVEL', 'debug'),
+        ],
+
+        'null' => [
+            'driver' => 'monolog',
+            'handler' => NullHandler::class,
+        ],
+
+        'emergency' => [
+            'path' => storage_path('logs/laravel.log'),
+        ],
+
+        'log_api_debug' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/log_debug/log_debug.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 20,
+        ],
+
+        'log_middle_ware' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/log_middle_ware/log_middle_ware.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 30,
+        ],
+
+        'log_payment_hook' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/log_payment_hook/log_payment_hook.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 30,
+        ], 
+        
+        'log_exception_payment' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/log_exception_payment/log_exception_payment.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 30,
+        ],
+
+        'log_paypal_direct_payment' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/log_paypal_direct_payment/log_paypal_direct_payment.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 30,
+        ],
+
+        'log_tazapay_card' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/log_tazapay_card/log_tazapay_card.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 30,
+        ],
+
+        'log_tazapay_checkout' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/log_tazapay_checkout/log_tazapay_checkout.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 30,
+        ],
+        
+        'log_paypal_smart_button_payment' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/log_paypal_smart_button_payment/log_paypal_smart_button_payment.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 30,
+        ],
+
+        'log_worldpay_payment_card' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/log_worldpay_payment_card/log_worldpay_payment_card.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 30,
+        ],
+        
+        'log_api_request_airwallex' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/log_api_request_airwallex/log_api_request_airwallex.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 30,
+        ],
+        
+        'log_hit_pay_payment' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/log_hit_pay_payment/log_hit_pay_payment.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 30,
+        ],
+
+        'log_currency_conversion' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/log_currency_conversion/log_currency_conversion.log'),
+             'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 30,
+        ],
+        
+        'log_api_request_airwallex' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/log_api_request_airwallex/log_api_request_airwallex.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 30,
+        ],
+    ],
+
+];

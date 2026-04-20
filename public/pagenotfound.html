@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Not Found</title>
+    <meta name="keywords" content="Not Found"/>
+    <meta name="description" content="Not Found"/>
+    <meta name="robots" content="noindex, follow">
+    <meta content='width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0' name='viewport'/>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+    }
+    body{
+        font-family: Roboto,sans-serif;
+        margin: 0;
+    }
+    .error {
+        height: 100vh;
+    }
+    .container, .error{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .error__img {
+        margin-bottom: 50px;
+        text-align: center;
+    }
+    .error__content {
+        margin-bottom: 30px;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 150%;
+        color: #4A4A4A;
+    }
+    a.btn {
+        text-decoration: none;
+        padding: 11px 0 10px;
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 24px;
+        border: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .duration-300 {
+        transition-duration: 300ms;
+    }
+    .text-white {
+        --tw-text-opacity: 1;
+        color: rgb(255 255 255 / var(--tw-text-opacity));
+    }
+    .font-medium {
+        font-weight: 500;
+    }
+    .text-lg {
+        line-height: 1.75rem;
+    }
+    .bg-\[length\:300\%_100\%\] {
+        background-size: 300% 100%;
+    }
+    .bg-blue-linear-btn {
+        background-image: linear-gradient(to right, #0A5AC8, #0CF, #0CF, #0A5AC8);
+    }
+    .rounded-xl {
+        border-radius: 0.75rem;
+    }
+    .cursor-pointer {
+        cursor: pointer;
+    }
+    .w-\[200px\] {
+        width: 200px;
+    }
+    .h-14 {
+        height: 3.5rem;
+    }
+    .block {
+        display: block;
+    }
+    .hover\:duration-300:hover {
+        transition-duration: 300ms;
+    }
+    .hover\:bg-\[100\%_0\]:hover {
+        background-position: 100% 0;
+    }
+    .hover\:scale-105:hover {
+        transform: scale(1.05);
+    }
+    @media (min-width: 1200px) {
+        .error {
+            padding: 40px 0 60px;
+        }
+        a.btn {
+            width: 200px;
+            height: 56px;
+        }
+    }
+    @media (max-width: 768px) {
+        picture{
+            display: block;
+            width: 100%!important;
+        }
+        .error {
+            max-width: 100%;
+            box-sizing: border-box;
+            margin: 0 20px;
+            padding: 40px 0 60px;
+        }
+        .container, .error__img img{
+            max-width: 100%;
+        }
+        .error__content {
+            font-size: 16px;
+        }
+        a.btn {
+            width: 175px;
+            height: 44px;
+            font-size: 14px;
+            line-height: 20px;
+        }
+        .error__img {
+            margin-bottom: 40px;
+        }
+    }
+</style>
+<body>
+<section class="error">
+    <div class="container">
+        <div class="error__img">
+            <picture>
+                <source media="(min-width:650px)" srcset="https://d253s9ebiwz0fw.cloudfront.net/uploads/404-error-img.png">
+                <source media="(min-width:0)" srcset="https://d253s9ebiwz0fw.cloudfront.net/uploads/404-error-img.png">
+                <img src="https://d253s9ebiwz0fw.cloudfront.net/uploads/404-error-img.png" title="Not Found GVP Corporation" alt="Not Found GVP Corporation">
+            </picture>
+        </div>
+        <div class="error__content">
+            The page you are looking for cannot be found.<br />
+            We are very sorry for the inconvenience.
+        </div>
+        <a href="/" class="btn block h-14 w-[200px] cursor-pointer rounded-xl bg-blue-linear-btn bg-[length:300%_100%] text-lg font-medium text-white duration-300 hover:scale-105 hover:bg-[100%_0] hover:duration-300 max-md:h-11 max-md:w-[175px] max-md:text-sm max-sm:mx-auto">
+            Home Page
+        </a>
+    </div>
+</section>
+</body>
+</html>
